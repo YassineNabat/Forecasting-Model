@@ -2,7 +2,7 @@
 
 A beginner-friendly project that forecasts weekly retail sales with **linear regression** in Python and scikit-learn. It was built for a presentation on machine learning and follows the full workflow: load, clean, split by time, train, evaluate, and forecast.
 
-![Forecast chart](forecast.png)
+![Forecast chart](output.png)
 
 ## Goal
 
